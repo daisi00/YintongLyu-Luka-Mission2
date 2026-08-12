@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luka's art page</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+    <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+  </head>
+
+  <body>
+    <header id="home">
+      <h1>Luka</h1>
+
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#artworks">Artworks</a></li>
+          <li><a href="#talent">Hidden Talent</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" class="hero">
+        <div class="hero-text">
+          <p class="section-label">Personal art page</p>
+          <h2>Art is try.</h2>
+          <p>Kia ora, I am Luka.</p>
+          <p>
+            Before studying UX, I worked as an early childhood manager for five
+            years. Art has always been part of how I connect, teach and tell
+            stories.
+          </p>
+          <a class="page-link" href="#artworks">See my artworks</a>
+        </div>
+
+        <div class="hero-image">
+          <img
+            src="greenPea.jpg"
+            alt="Luka holding flowers and wearing a green dress"
+          />
+        </div>
+      </section>
+
+      <section id="artworks" class="section">
+        <p class="section-label">Selected work</p>
+        <h2>My artworks</h2>
+        <p>
+          These pieces show different parts of my creative life: painting,
+          playful experiments and making art with children.
+        </p>
+
+        <button id="art-button" type="button">Count my art stories</button>
+        <p id="art-message">
+          Click the button to count the stories in this collection.
+        </p>
+
+        <div class="art-grid">
+          <article class="art-card">
+            <img
+              src="CottageInTheSnow.jpg"
+              alt="Luka holding a painting of a cottage in the snow"
+            />
+            <h3>Cottage in the Snow</h3>
+            <p>
+              A textured winter landscape with a warm light in a cold scene.
+            </p>
+          </article>
+
+          <article class="art-card">
+            <img
+              src="Volcano.jpg"
+              alt="A colourful painting of a volcano under a yellow moon"
+            />
+            <h3>Volcano</h3>
+            <p>
+              A bright experiment with texture, night colours and flowing lava.
+            </p>
+          </article>
+
+          <article class="art-card">
+            <img
+              src="waterDrop.jpg"
+              alt="Luka holding a painting of blue water dripping from a jar"
+            />
+            <h3>Water Drop</h3>
+            <p>
+              A playful study that connects the painted water with the real
+              world.
+            </p>
+          </article>
+
+          <article class="art-card little-artists-card">
+            <img
+              src="littleArtists.jpg"
+              alt="A collection of art activities made with young children"
+            />
+            <h3>Creating with Little Artists</h3>
+            <p>
+              Egg station, clothing designs, frozen flowers, doodles, collages,
+              foil pumpkin lanterns and many more experiments.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="talent" class="section talent-section">
+        <div class="talent-text">
+          <h2>My hidden talent</h2>
+          <p>I often manage to hit _____ into the fence.</p>
+          <button id="talent-button" type="button">Show the evidence</button>
+          <p id="talent-message">The photograph is currently hidden.</p>
+        </div>
+
+        <div class="talent-image">
+          <img
+            id="tennis-image"
+            src="tennis.jpg"
+            alt="A tennis ball stuck in a wire fence"
+          />
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Luka's personal page</p>
+      <a href="#home">Back to top</a>
+    </footer>
+  </body>
+</html>
